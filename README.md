@@ -648,3 +648,24 @@ Review config carefully before applying to production.
 Hardening is your own responsibility.
 ## 📄 License
 MIT
+
+
+## Roadmap
+
+Here's what we're working on. Priorities may shift based on community feedback.
+
+### Q1 2026
+- [ ] WebSocket real-time updates
+- [ ] GraphQL API (parallel to REST)
+- [ ] Plugin system v1
+
+### Q2 2026
+- [ ] Multi-tenant support
+- [ ] SSO / OAuth2.0 integration
+- [ ] Mobile push notifications
+
+### Far Future
+- [ ] WASM compilation for edge deployment
+- [ ] AI-assisted auto-debugging
+
+Vote on features in our [roadmap discussions](https://github.com/VeraHalele/PUAClaw/discussions).
