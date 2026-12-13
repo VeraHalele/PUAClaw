@@ -669,3 +669,20 @@ Here's what we're working on. Priorities may shift based on community feedback.
 - [ ] AI-assisted auto-debugging
 
 Vote on features in our [roadmap discussions](https://github.com/VeraHalele/PUAClaw/discussions).
+
+
+## Environments
+
+PUAClaw operates three environments.
+
+| Env | Purpose | Deploy | Data | URL |
+|-----|---------|--------|------|-----|
+| **dev** | Day-to-day dev | On every push | Fresh seed data | dev.PUAClaw.example.com |
+| **staging** | Pre-prod verification | On merge to main | Production copy (anonymized) | staging.PUAClaw.example.com |
+| **production** | Live service | On tagged release | Real | PUAClaw.example.com |
+
+### Promotion Flow
+`dev → staging` (auto on merge) → manual approval → `production` (on tag)
+
+### Secrets Management
+All secrets in environment variables — never hardcoded. Rotate quarterly via Vault.
