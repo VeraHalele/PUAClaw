@@ -641,3 +641,10 @@ PUAClaw 学术委员会谨向以下各方致以诚挚谢意:
     <em>在本仓库的制作过程中没有龙虾受到伤害。有几只表示略感不适。</em>
   </sub>
 </p>
+
+
+## 🔒 Security
+Review config carefully before applying to production.
+Hardening is your own responsibility.
+## 📄 License
+MIT
